@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BORDE — Ногтевая студия</title>
+
+<style>
+
+/* ЦВЕТА САЙТА */
+
+:root {
+    --bordo: #6C151E;
+    --green: #0F3D3A;
+    --cream: #F5DABF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: #332A27;
+    font-family: Georgia, serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ШАПКА */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #d6bba5;
+}
+
+.logo {
+    font-size: 30px;
+    color: var(--bordo);
+    letter-spacing: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--bordo);
+}
+
+.header-button {
+    background: transparent;
+    border: 1px solid var(--bordo);
+    color: var(--bordo);
+    padding: 12px 20px;
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 65px 0;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: normal;
+    line-height: 1.1;
+    color: var(--bordo);
+    margin: 25px 0;
+}
+
+.hero h1 em {
+    font-style: italic;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #74655c;
+}
+
+.hero img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+/* КНОПКИ */
+
+.button {
+    display: inline-block;
+    background: var(--bordo);
+    color: white;
+    padding: 16px 25px;
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+/* УСЛУГИ */
+
+.services {
+    background: var(--green);
+    color: var(--cream);
+    padding: 65px 0;
+}
+
+.services h2 {
+    font-size: 42px;
+    font-weight: normal;
+    margin: 20px 0 35px;
+}
+
+.service {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 23px 10px;
+    border-top: 1px solid #ffffff35;
+}
+
+.service-name {
+    font-size: 19px;
+}
+
+.service-time {
+    font-size: 12px;
+    margin-top: 8px;
+    opacity: 0.7;
+}
+
+.service-price {
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+/* ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ */
+
+#moreServices {
+    display: none;
+}
+
+#moreServices.show {
+    display: block;
+}
+
+.more-button {
+    display: block;
+    margin: 35px auto 0;
+    padding: 15px 35px;
+    background: var(--cream);
+    color: var(--green);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* О СТУДИИ */
+
+.about {
+    padding: 80px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.about h2 {
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--bordo);
+    margin: 20px 0;
+}
+
+.about p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #74655c;
+}
+
+/* ЗАПИСЬ */
+
+.booking {
+    background: var(--bordo);
+    color: var(--cream);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.booking h2 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.booking p {
+    font-size: 14px;
+}
+
+.booking .button {
+    background: var(--cream);
+    color: var(--bordo);
+}
+
+/* ПОДВАЛ */
+
+footer {
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer .logo {
+    font-size: 23px;
+}
+
+.socials {
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+}
+
+.socials a:hover {
+    color: var(--bordo);
+}
+
+/* ТЕЛЕФОН */
+
+@media (max-width: 700px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 0;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero img {
+        height: 320px;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .service {
+        gap: 10px;
+    }
+
+    .service-name {
+        font-size: 16px;
+    }
+
+    .service-price {
+        font-size: 15px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .booking h2 {
+        font-size: 32px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .socials {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ШАПКА -->
+
+<header class="container">
+
+    <a href="#" class="logo">BORDE</a>
+
+    <nav>
+        <a href="#services">Услуги и цены</a>
+        <a href="#about">О студии</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#booking" class="header-button">
+        Записаться ↗
+    </a>
+
+</header>
+
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+
+<section class="container hero">
+
+    <div>
+
+        <p>НОГТЕВАЯ СТУДИЯ · МОСКВА</p>
+
+        <h1>
+            Красота<br>
+            в каждом<br>
+            <em>касании.</em>
+        </h1>
+
+        <p>
+            Бережный маникюр, чистые линии
+            и время, которое принадлежит только вам.
+        </p>
+
+        <a href="#booking" class="button">
+            Выбрать время ↗
+        </a>
+
+    </div>
+
+    <div>
+
+        <!-- СЮДА ДОБАВЬ СВОЮ ФОТОГРАФИЮ -->
+
+        <img src="images/hero.jpg"
+             alt="Маникюр">
+
+    </div>
+
+</section>
+
+
+<!-- УСЛУГИ И ЦЕНЫ -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+    <p>01 / УСЛУГИ И ЦЕНЫ</p>
+
+    <h2>Ничего лишнего.<br>
+        Только уход.</h2>
+
+
+    <!-- ПЕРВЫЕ 5 УСЛУГ -->
+
+    <div id="firstServices">
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Гигиенический маникюр
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">1 500 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Наращивание ногтей
+                </div>
+                <div class="service-time">2 часа</div>
+            </div>
+            <div class="service-price">3 500 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Наращивание ногтей — выкладной френч
+                </div>
+                <div class="service-time">2 ч 30 мин</div>
+            </div>
+            <div class="service-price">4 500 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Педикюр — гигиена пальцев
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">1 500 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Педикюр гигиенический
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">2 300 ₽</div>
+        </div>
+
+    </div>
+
+
+    <!-- ОСТАЛЬНЫЕ УСЛУГИ -->
+
+    <div id="moreServices">
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Покрытие без маникюра
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">1 700 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Снятие + маникюр + покрытие
+                </div>
+                <div class="service-time">2 часа</div>
+            </div>
+            <div class="service-price">от 2 200 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Снятие + педикюр, полная обработка + покрытие гель-лак
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">3 000 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Коррекция нарощенных ногтей
+                </div>
+                <div class="service-time">2 часа</div>
+            </div>
+            <div class="service-price">2 800 ₽</div>
+        </div>
+
+        <div class="service">
+            <div>
+                <div class="service-name">
+                    Эстетический педикюр с покрытием гель-лак
+                </div>
+                <div class="service-time">1 час</div>
+            </div>
+            <div class="service-price">2 200 ₽</div>
+        </div>
+
+    </div>
+
+
+    <button class="more-button"
+            onclick="showServices()"
+            id="moreButton">
+
+        Показать все услуги ↓
+
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- О СТУДИИ -->
+
+<section class="container about" id="about">
+
+    <!-- СЮДА МОЖНО ДОБАВИТЬ ВТОРУЮ ФОТОГРАФИЮ -->
+
+    <img src="images/about.jpg"
+         alt="Атмосфера студии">
+
+    <div>
+
+        <p>02 / ФИЛОСОФИЯ BORDE</p>
+
+        <h2>
+            Маленький ритуал.<br>
+            Большая любовь к себе.
+        </h2>
+
+        <p>
+            Мы за красоту, в которой комфортно.
+            За оттенок, который отражает настроение.
+            И за спокойный час без спешки —
+            только вы и забота о себе.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ЗАПИСЬ -->
+
+<section class="booking" id="booking">
+
+    <p>ВРЕМЯ ДЛЯ СЕБЯ</p>
+
+    <h2>Ваш идеальный оттенок ждёт.</h2>
+
+    <p>
+        Выберите удобный способ связаться с нами.
+    </p>
+
+    <a href="booking.html" class="button">
+        Записаться на маникюр ↗
+    </a>
+
+</section>
+
+
+<!-- ПОДВАЛ -->
+
+<footer class="container" id="contacts">
+
+    <a href="#" class="logo">BORDE</a>
+
+    <div class="socials">
+
+        <a href="https://t.me/">
+            Telegram ↗
+        </a>
+
+        <a href="https://vk.com/">
+            ВКонтакте ↗
+        </a>
+
+        <a href="https://instagram.com/">
+            Instagram ↗
+        </a>
+
+    </div>
+
+    <p>© BORDE, 2026</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function showServices() {
+
+    let services = document.getElementById("moreServices");
+
+    let button = document.getElementById("moreButton");
+
+    if (services.classList.contains("show")) {
+
+        services.classList.remove("show");
+
+        button.innerText = "Показать все услуги ↓";
+
+    } else {
+
+        services.classList.add("show");
+
+        button.innerText = "Скрыть услуги ↑";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

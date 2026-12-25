@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Запись — BORDE</title>
+
+    <style>
+
+        :root {
+            --bordo: #6C151E;
+            --green: #0F3D3A;
+            --cream: #F5DABF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--bordo);
+            font-family: Georgia, serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #d6bba5;
+        }
+
+        .logo {
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+
+        .back {
+            font-size: 13px;
+        }
+
+        .main {
+            min-height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .booking-card {
+            background: var(--green);
+            color: var(--cream);
+            width: 100%;
+            max-width: 650px;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: normal;
+            margin: 25px 0;
+        }
+
+        .description {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.8;
+            opacity: 0.85;
+        }
+
+        .phone-title {
+            margin-top: 40px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .phone {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 27px;
+            border-bottom: 1px solid var(--cream);
+            padding-bottom: 8px;
+        }
+
+        .social-title {
+            margin-top: 45px;
+            font-size: 14px;
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .socials a {
+            border: 1px solid var(--cream);
+            padding: 13px 18px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .socials a:hover {
+            background: var(--cream);
+            color: var(--green);
+        }
+
+        .welcome {
+            margin-top: 45px;
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            color: #76685f;
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 20px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            .booking-card {
+                padding: 45px 20px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .phone {
+                font-size: 23px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ШАПКА -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            BORDE
+        </a>
+
+        <a href="index.html" class="back">
+            ← Главная
+        </a>
+
+    </header>
+
+
+    <!-- СТРАНИЦА ЗАПИСИ -->
+
+    <section class="main">
+
+        <div class="booking-card">
+
+            <p class="subtitle">
+                BORDE / BEAUTY STUDIO
+            </p>
+
+            <h1>
+                Будем рады<br>
+                видеть вас!
+            </h1>
+
+            <p class="description">
+                Хотите записаться на маникюр или педикюр?
+                Позвоните нам по телефону или напишите
+                в любую удобную социальную сеть.
+                Мы с радостью подберём для вас удобное время.
+            </p>
+
+
+            <!-- НОМЕР ТЕЛЕФОНА -->
+
+            <p class="phone-title">
+                ЗАПИСЬ ПО ТЕЛЕФОНУ
+            </p>
+
+            <!-- ЗАМЕНИ НОМЕР НА СВОЙ -->
+
+            <a href="tel:+70000000000" class="phone">
+                +7 (___) ___-__-__
+            </a>
+
+
+            <!-- СОЦИАЛЬНЫЕ СЕТИ -->
+
+            <p class="social-title">
+                Мы также есть в социальных сетях
+            </p>
+
+            <div class="socials">
+
+                <a href="https://t.me/">
+                    Telegram ↗
+                </a>
+
+                <a href="https://vk.com/">
+                    ВКонтакте ↗
+                </a>
+
+                <a href="https://instagram.com/">
+                    Instagram ↗
+                </a>
+
+            </div>
+
+
+            <p class="welcome">
+                Ждём вас в BORDE!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПОДВАЛ -->
+
+    <footer>
+
+        BORDE · BEAUTY STUDIO · 2026
+
+    </footer>
+
+</body>
+</html>
